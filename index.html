@@ -6,76 +6,37 @@
   <title>Valeria Olguin | Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
 
   <header>
     <nav>
-      <h1>Valeria Olguin</h1>
+      <h1><a href="index.html" style="color: inherit; text-decoration: none;">Valeria Olguin</a></h1>
       <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section id="hero">
-      <h2>Hi, I'm Valeria!</h2>
-      <p>I am a Junior at Barnard College, studying Computer Science 💻. </p>
-      <p> My technical interests are AI and Machine Learning!</p>
-    </section>
 
-    <section id="about">
-      <h3>About Me</h3>
-      <p>I’ve always believed that the best technology is 
-        built at the intersection of technical precision and human impact. 
-        Whether I’m diving into machine learning architectures or analyzing
-        how institutional tech policies affect student well-being,
-        I’m driven by a desire to build solutions that solve real world challenges. 
-        I’m big on continuously learning and building my skills, and believe taking initiative is key to growth.</p>
-    </section>
 
-    <section id="projects">
-      <h3>Projects</h3>
-      <div class="project-grid">
-        <div class="project-card">
-          <h4>Probing &amp; Steering Valence in LLMs</h4>
-          <p class="project-meta">Python · PyTorch · Qwen3-1.7B · Hugging Face · scikit-learn</p>
-          <p>
-          Investigated how <strong>Qwen3-1.7B</strong> encodes positive and negative valence across its 
-          hidden layers using linear probing and PyTorch forward-hook activation steering. Achieved up to 
-          <strong>0.940 F1</strong> on topic-controlled Positive Reframings (Layer 20), 
-          <strong>0.845 F1</strong> on TweetEval (Layer 25), and <strong>0.740 F1</strong> on GoEmotions 
-          (Layer 13), analyzing cross-dataset direction alignment and controllable generation.
-          </p>
-          <div class="project-links">
-          <a href="https://github.com/v-yaya/nlp-emotion-reframing/blob/main/nlp_default_project_final.py" target="_blank">View Code →</a>
-          <a href="https://github.com/v-yaya/nlp-emotion-reframing/blob/main/BC3705_Final_Report.pdf" target="_blank" style="margin-left: 1rem;">Read Paper →</a>
-          </div>
-        </div>
+  <section id="hero">
+    <span class="hero-badge">Barnard College · Computer Science</span>
+    <h2>Hi, I'm Valeria!</h2>
+    <p>I am a Junior at Barnard College studying Computer Science, with a focus on <strong>AI and Machine Learning</strong>.</p>
+    <div class="hero-actions">
+      <a href="projects.html" class="btn btn-primary">View Projects →</a>
+      <a href="about.html" class="btn btn-secondary">About Me</a>
+    </div>
+  </section>
 
-        <div class="project-card">
-          <h4>Fashion Datasets Project</h4>
-          <p>An interactive terminal application built collaboratively with a team using clean 
-          object-oriented design principles. Parses multiple fashion and consumer JSON datasets 
-          to let users explore trending seasonal colors, top-selling brand items, and emerging 
-          style trends—backed by JUnit testing. </p>
-          <div class="project-links">
-          <a href="https://github.com/ezinne0/FashionDatasetsProject.git" target="_blank">View Code →</a>
-          </div>
-        </div>
-        <!-- Add more project cards here -->
-      </div>
-    </section>
 
-    <section id="contact">
-      <h3>Get in Touch</h3>
-      <p>If you love talking about tech, research, 
-        or want to collaborate on meaningful projects, let's chat!
-        Reach out at <a href="vao2115@barnard.edu">vao2115@barnard.edu</a>.</p>
-    </section>
-  </main>
+  
+
+
 
   <footer>
     <p>&copy; 2026 Valeria Olguin</p>

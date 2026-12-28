@@ -77,11 +77,21 @@ section {
 }
 
 /* Removes default blue/purple underlines */
+
+nav h1 a {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-color, #0F172A);
+  letter-spacing: -0.02em;
+}
+
 nav a {
-  text-decoration: none;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
   color: var(--muted-text, #475569);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.9rem;
+  text-decoration: none;
   transition: color 0.2s ease;
 }
 
@@ -142,4 +152,71 @@ section h3 {
 
 .project-card a:hover {
   text-decoration: underline;
+}
+
+
+/* Small monospace badge above the headline */
+.hero-badge {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--accent-color, #2563EB);
+  background-color: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 1.25rem;
+}
+
+/* Primary & Secondary CTA Buttons */
+.hero-actions {
+  display: flex;
+  gap: 0.85rem;
+  margin-top: 2rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.25rem;
+  border-radius: 8px;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background-color: var(--accent-color, #2563EB);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background-color: #1D4ED8;
+}
+
+.btn-secondary {
+  background-color: #FFFFFF;
+  color: var(--text-color, #0F172A);
+  border: 1px solid #CBD5E1;
+}
+
+.btn-secondary:hover {
+  border-color: var(--accent-color, #2563EB);
+  color: var(--accent-color, #2563EB);
+}
+
+/* Aligns footer with header & main content */
+footer {
+  max-width: 900px;
+  margin: 4rem auto 0;
+  padding: 1.5rem 2rem 2.5rem;
+  border-top: 1px solid #E2E8F0;
+  color: var(--muted-text, #64748B);
+  font-size: 0.85rem;
 }
