@@ -131,7 +131,7 @@ section h3 {
 }
 
 .project-card:hover {
-  border-color: var(--accent-color, #2563EB);
+  border-color: var(--accent-color, hsl(222, 29%, 88%));
   transform: translateY(-2px);
 }
 
@@ -143,7 +143,7 @@ section h3 {
 .project-card a {
   display: inline-block;
   margin-top: 1.25rem;
-  color: var(--accent-color, #2563EB);
+  color: var(--accent-color, hsl(220, 6%, 79%));
   text-decoration: none;
   font-weight: 600;
   font-family: 'JetBrains Mono', monospace;
@@ -219,4 +219,45 @@ footer {
   border-top: 1px solid #E2E8F0;
   color: var(--muted-text, #64748B);
   font-size: 0.85rem;
+}
+
+/* lights up logo is hovered over  */
+.contact-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  color: var(--text-color, #0F172A);
+  margin-bottom: 0.65rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.contact-card:hover .contact-icon {
+  background-color: #EFF6FF;
+  border-color: #BFDBFE;
+  color: var(--accent-color, #2563EB);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  max-width: 500px; /* Keeps the cards from stretching too wide across the screen */
+}
+
+/* Force white text on primary blue buttons inside project cards */
+.project-links a.btn-primary {
+  color: #FFFFFF;
+}
+
+.project-links a.btn-secondary {
+  color: #0F172A;
+}
+
+.project-links a.btn {
+  font-family: 'Inter', system-ui, sans-serif;
 }
