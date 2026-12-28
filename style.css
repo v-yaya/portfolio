@@ -261,3 +261,21 @@ footer {
 .project-links a.btn {
   font-family: 'Inter', system-ui, sans-serif;
 }
+
+/* Centers the hero block horizontally and vertically on the Home page */
+#hero {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+#hero p {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Centers the View Projects / About Me buttons */
+#hero .hero-actions {
+  justify-content: center;
+}
